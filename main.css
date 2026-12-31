@@ -15,7 +15,7 @@ html {
   }
   .typing{
     color: #e31e5d;
-    border-right: 4px solid blue;
+    border-right: 4px solid;
     padding-right: 5px;
     white-space: nowrap;
     overflow: hidden;
@@ -39,6 +39,9 @@ html {
     -webkit-backdrop-filter: blur(15px);
     border: 1px solid rgba(4, 4, 4, 0.3);
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.918);
+}
+.mail a{
+    color: rgb(214, 123, 208);
 }
   .bg {
     animation:slide 3s ease-in-out infinite alternate;
@@ -110,8 +113,8 @@ html {
 }
 
 body {
-    background: black;
-    color: white;
+    background: #211638;
+    color: #F8F7FF;
 }
 
 section {
@@ -1661,4 +1664,373 @@ body {
         padding: 15px;
         border-radius: 16px;
     }
+}
+
+/* =========================================================
+   MIDNIGHT BLACK + ROYAL PURPLE THEME
+   Add-on overrides: keeps the existing animations and layout.
+   ========================================================= */
+:root {
+    --bg-color: #100D1C;
+    --snd-bg-color: #211638;
+    --text-color: #F8F7FF;
+    --main-color: #8B5CF6;
+    --accent-soft: #C4B5FD;
+    --muted-color: #B8AECF;
+    --card-color: #1A1430;
+}
+
+html, body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+body {
+    background: var(--bg-color);
+}
+
+/* Keep the moving gradient; only its colours change. */
+.bg {
+    background-image: linear-gradient(-60deg, #8B5CF6 50%, #211638 50%);
+    opacity: .42;
+}
+
+.bg2, .bg3 {
+    opacity: .32;
+}
+
+.header {
+    background: rgba(33, 22, 56, .96);
+    filter: drop-shadow(0 0 10px rgba(139, 92, 246, .42));
+    border-bottom: 1px solid rgba(196, 181, 253, .16);
+}
+
+.logo, .navbar a, .footer, .footer-text {
+    color: var(--text-color);
+}
+
+.navbar a:hover,
+.navbar a.active,
+.tab-titles :hover {
+    color: var(--accent-soft);
+}
+
+#menu-icon { color: var(--text-color); }
+
+/* Hero and shared accent text */
+.text { color: var(--text-color); }
+.typing {
+    color: var(--accent-soft);
+    border-right-color: var(--main-color);
+}
+
+span,
+.home-content h3 span,
+.about-content span,
+.heading span,
+.exp-card h3,
+.experience span,
+.tab-contents ul li span,
+.stat-card span,
+.footer h4 {
+    color: var(--accent-soft);
+}
+
+.home-content h3 span {
+    filter: drop-shadow(0 0 10px rgba(139, 92, 246, .35));
+}
+
+/* Glass panels */
+.glass-card,
+.exp-card,
+.exp-cardd,
+.exp-cardeducation,
+.cert-card,
+.timeline-card {
+    background: rgba(33, 22, 56, .72);
+    border: 1px solid rgba(196, 181, 253, .20);
+    color: var(--text-color);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, .38);
+}
+
+.glass-card {
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+.desc,
+.cert-card p,
+.timeline-card p,
+.stat-card p {
+    color: var(--muted-color);
+}
+
+.stat-card h1 { color: var(--accent-soft); }
+
+/* Buttons and social links */
+.btn,
+.view {
+    background: var(--main-color);
+    color: #FFFFFF;
+    box-shadow: 0 0 1rem rgba(139, 92, 246, .35);
+}
+
+.btn:hover,
+.view:hover {
+    background: #7C3AED;
+    box-shadow: 0 0 1.4rem rgba(196, 181, 253, .28);
+}
+
+.social-media a {
+    border-color: var(--main-color);
+    color: var(--accent-soft);
+}
+
+.social-media a:hover {
+    background: var(--main-color);
+    color: #FFFFFF;
+    box-shadow: 0 0 1rem rgba(139, 92, 246, .45);
+}
+
+/* Tabs and skill labels */
+.tab-links::after { background: var(--main-color); }
+.tab-links.active-link { color: var(--accent-soft); }
+.tab-contents ul li span { color: var(--accent-soft); }
+
+/* Experience and education */
+.tag {
+    background: rgba(139, 92, 246, .18);
+    color: var(--accent-soft);
+    border: 1px solid rgba(196, 181, 253, .28);
+}
+
+.exp-card h4,
+.exp-cardeducation span { color: var(--accent-soft); }
+
+.date {
+    border-color: rgba(196, 181, 253, .55);
+    color: var(--accent-soft);
+}
+
+.clickhere a,
+#openPopup {
+    color: var(--accent-soft);
+}
+
+.clickhere a:hover,
+#openPopup:hover {
+    color: #DDD6FE;
+    text-shadow: 0 0 10px rgba(139, 92, 246, .45);
+}
+
+/* Certificates */
+.cert-card h3 { color: var(--text-color); }
+.cert-card p, .cert-card span { color: var(--muted-color); }
+.cert-card a { color: var(--accent-soft); }
+.cert-card a:hover { background: var(--main-color); color: #FFFFFF; }
+
+.pill,
+.blue,
+.yellow,
+.green {
+    background: rgba(139, 92, 246, .16);
+    color: var(--accent-soft);
+    border: 1px solid rgba(196, 181, 253, .22);
+}
+
+/* Service cards */
+.service-container .service-box {
+    background: rgba(33, 22, 56, .78);
+    color: var(--text-color);
+    border: 1px solid rgba(196, 181, 253, .16);
+}
+
+.service-box i {
+    color: var(--accent-soft);
+    box-shadow: 0 0 1rem rgba(139, 92, 246, .35);
+}
+
+.service-container .service-box:hover {
+    border-color: var(--main-color);
+    box-shadow: 0 0 1.2rem rgba(139, 92, 246, .18);
+}
+
+/* Project cards and image overlays */
+.portfolio-box,
+.certificate-box {
+    border-color: rgba(196, 181, 253, .48);
+    box-shadow: 0 0 1rem rgba(139, 92, 246, .20);
+    filter: drop-shadow(0 0 8px rgba(139, 92, 246, .20));
+}
+
+.portfolio-box .portfolio-layer,
+.certificate-box .certificate-layer {
+    background: linear-gradient(rgba(16, 13, 28, .12), rgba(55, 32, 94, .96));
+}
+
+.portfolio-layer h4,
+.certificate-layer h4 { color: #FFFFFF; }
+
+.portfolio-layer a i,
+.certificate-layer a i { color: var(--main-color); }
+
+.portfolio-layer a:hover,
+.certificate-layer a:hover { background: var(--accent-soft); }
+
+/* Contact form */
+.contact form {
+    filter: drop-shadow(0 0 3.6px rgba(139, 92, 246, .35));
+}
+
+.contact form .input-box input,
+.contact form textarea {
+    background: #211638;
+    color: var(--text-color);
+    border: 1px solid rgba(196, 181, 253, .24);
+}
+
+.contact form .input-box input:focus,
+.contact form textarea:focus {
+    border-color: var(--main-color);
+}
+
+.contact form ::placeholder { color: #C5BBD9; }
+
+/* Popup */
+.popup-content {
+    background: #211638;
+    border: 1px solid rgba(196, 181, 253, .25);
+}
+
+.close-btn { color: #211638; }
+.close-btn:hover { background: var(--accent-soft); }
+
+.popup-card {
+    background: linear-gradient(135deg, #211638, #39245F);
+    border: 1px solid rgba(196, 181, 253, .20);
+}
+
+.popup-card h3 { color: var(--accent-soft); }
+.popup-card a { background: var(--main-color); color: #FFFFFF; }
+
+/* Timeline */
+.title span { color: var(--accent-soft); }
+.timeline::before { background: rgba(139, 92, 246, .65); }
+.center-dot {
+    background: var(--main-color);
+    box-shadow: 0 0 15px rgba(139, 92, 246, .55);
+}
+
+.timeline-card:hover {
+    box-shadow: 0 0 25px rgba(139, 92, 246, .24);
+    border-color: rgba(196, 181, 253, .48);
+}
+
+.timeline-card button {
+    background: var(--main-color);
+    color: #FFFFFF;
+}
+
+.timeline-card button:hover { background: #7C3AED; }
+
+/* Footer */
+.footer {
+    background: #211638;
+    border: 1px solid rgba(196, 181, 253, .20);
+    filter: drop-shadow(0 0 9px rgba(139, 92, 246, .28));
+}
+
+.footer h4 { background: transparent; }
+.footer-iconTop { background: #100D1C; }
+.footer-iconTop a i { color: var(--accent-soft); }
+.footer-iconTop a:hover { box-shadow: 0 0 1rem var(--main-color); }
+
+/* Mobile navigation */
+@media (max-width: 768px) {
+    .navbar {
+        background: #211638;
+        border-top-color: rgba(196, 181, 253, .30);
+        box-shadow: 0 .5rem 1rem rgba(139, 92, 246, .16);
+    }
+}
+
+/* Accessibility: respect reduced-motion preferences without removing
+   animations for visitors who have not requested reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+    .bg,
+    .home-img img,
+    .typing,
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* Home layout: keep the purple glass card, remove any dark outer wrapper. */
+.home,
+.home > .content,
+.home-content,
+.home-img {
+    background: transparent !important;
+    box-shadow: none;
+    border: 0;
+}
+
+/* Preserve the purple glass container itself. */
+.home .glass-card {
+    background: rgba(33, 22, 56, .82) !important;
+    border: 1px solid rgba(196, 181, 253, .20) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, .38) !important;
+}
+html,
+body {
+    background: transparent !important;
+    color: #F8F7FF;
+}
+
+/* Animated background */
+.bg {
+    background-image: linear-gradient(
+        -60deg,
+        #8B5CF6 50%,
+        #211638 50%
+    );
+    opacity: 0.65;
+    z-index: -1;
+}
+
+/* Glass card */
+.glass-card {
+    background: rgba(33, 22, 56, 0.55);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(196, 181, 253, 0.25);
+    box-shadow: 0 8px 32px rgba(139, 92, 246, 0.2);
+}
+/* Fix Education content overflowing outside main container */
+
+.exp-card {
+    height: auto !important;
+    min-height: 50rem;
+    overflow: visible;
+    padding-bottom: 40px;
+    box-sizing: border-box;
+}
+
+/* Education content stays inside main container */
+#education {
+    width: 100%;
+    box-sizing: border-box;
+    padding-bottom: 20px;
+}
+
+.exp-cardeducation {
+    width: 80%;
+    margin: 20px auto;
+    box-sizing: border-box;
 }
